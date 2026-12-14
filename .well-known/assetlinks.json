@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.digitalpressbr.alertaai",
+      "sha256_cert_fingerprints": [
+        "2A:38:39:44:C4:D1:59:88:FC:BA:CD:C8:55:53:FD:6B:01:1F:D9:38:40:E2:57:EC:EB:4B:DE:1C:EB:98:5B:8B"
+      ]
+    }
+  }
+]
